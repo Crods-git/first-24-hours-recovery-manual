@@ -1,20 +1,29 @@
+# 🔐 Securing Your Root of Trust: Primary Email & MFA
 
-# 💳 Protecting Your Phone Number & Financial Accounts
-
-Once your primary email is locked down, secure your mobile carrier account and financial institutions to block financial theft and number hijacking.
+Your primary email account is the backbone of your digital identity. If an attacker controls your inbox, they can reset passwords for almost every other service you use. Work through this checklist carefully from a clean device.
 
 ---
 
-### Part 1: Mobile Carrier & SIM Swap Defense
-Your phone number is frequently used for bank alerts and account recovery. Prevent attackers from transferring your number to another SIM card:
-1. **Set a Carrier Account PIN / Port Freeze:** Call your mobile provider or log into your carrier portal to add a custom **Port-Out PIN** or **Number Lock**. This blocks unauthorized SIM swaps even if someone has your basic personal info.
-2. **Audit your carrier profile:** Confirm that no unauthorized secondary users, eSIMs, or call-forwarding rules have been added to your line.
-3. **Enable a SIM PIN on your phone:** In your phone's cellular settings, set a local **SIM PIN** so the physical SIM card cannot be moved to another device and used without a code.
+### Step 1: Lock Down the Inbox
+1. **Update your password:** Use a unique, randomly generated passphrase (at least 16+ characters) stored in a trusted password manager—or written down safely offline while you recover.
+2. **Terminate all active sessions:** Go to your account's *Security* or *Devices* tab and click **"Sign out of all other sessions."** This kicks out anyone currently logged in via stolen session cookies.
+3. **Inspect email forwarding & filters:**
+   * Check **Forwarding settings** to ensure emails aren't silently copying to an unknown address.
+   * Check **Inbox rules/filters** for hidden rules that automatically archive, delete, or redirect messages from banks, crypto exchanges, or security teams.
+4. **Review recovery contact details:** Verify that your backup email address and recovery phone number actually belong to you.
 
-### Part 2: Banking, Cards & Credit Protection
-1. **Call your bank directly:** Use the official phone number printed on the back of your debit/credit card. Ask the fraud team to:
-   * Freeze or replace compromised cards.
-   * Invalidate active mobile wallet tokens (Apple Pay / Google Pay) linked to old cards.
-   * Place an enhanced verbal password or fraud alert on your profile.
-2. **Review recent statements & pending authorizations:** Look closely for tiny "test" charges ($0.01–$1.00) alongside larger unauthorized transfers.
-3. **Freeze your credit:** If sensitive identity documents (passport, national ID, tax ID) were exposed, place a security freeze with major credit bureaus in your country to prevent new loans or accounts from being opened in your name.
+### Step 2: Upgrade Multi-Factor Authentication (MFA)
+Not all two-factor authentication methods offer the same protection:
+* **Best (Phishing-Resistant):** Hardware Security Keys (e.g., YubiKey) or platform Passkeys. Register at least **two** hardware keys so you always have a physical backup.
+* **Strong:** Time-based Authenticator Apps (e.g., Aegis, Bitwarden Authenticator, Google/Microsoft Authenticator).
+* **Avoid if possible:** SMS text messages or unencrypted email codes, which are vulnerable to SIM swapping and interception.
+
+### Step 3: Clean Up Third-Party App Permissions (OAuth)
+Attackers often maintain access even after a password change by abusing connected apps ("Sign in with Google/Apple/Microsoft"):
+1. Open your account's **Third-Party Apps & Services** permissions page.
+2. Revoke access for any app, script, or browser extension you do not recognize or no longer actively use.
+
+### Step 4: Store Backup Codes Safely
+* Download or write down your **2FA recovery codes** on paper.
+* Keep them in a secure physical spot (like a locked drawer or safe)—never leave them in your Downloads folder or email drafts.
+
