@@ -33,4 +33,3 @@ Work through these guides in order from a **known-clean device**:
 
 ## ⚖️ Disclaimer
 This manual provides general educational guidance for standard account recovery and personal digital hygiene. Always verify official contact numbers independently (such as the phone number on the back of your bank card) before sharing sensitive account details.
-
